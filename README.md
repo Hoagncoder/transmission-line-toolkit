@@ -1,7 +1,7 @@
 # Transmission Line Toolkit
 
-[![CI](https://github.com/<Hoagncoder>/transmission-line-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/<your-username>/transmission-line-toolkit/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+[![CI](https://github.com/Hoagncoder/transmission-line-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/Hoagncoder/transmission-line-toolkit/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
 A small Python library and command-line tool for **transmission-line analysis and
@@ -20,19 +20,18 @@ reflection coefficient, VSWR and losses, and designs matching networks that it t
 - **Sweeps** of `Zin`, VSWR and the voltage standing-wave pattern, exportable to CSV and plots.
 - **Web app** (Streamlit): live metrics, matching method selection and design tables with diagrams.
 - **Command-line interface** (`tlmatch`) with an interactive mode, plus a clean Python API.
-- Tested with `pytest`; independent checks rebuild `Zin` from the component values.
 
 ## Installation
 
 ```bash
-git clone https://github.com/<Hoagncoder>/transmission-line-toolkit.git
+git clone https://github.com/Hoagncoder/transmission-line-toolkit.git
 cd transmission-line-toolkit
 pip install -e ".[plot]"        # CLI + matplotlib plots
 pip install -e ".[web]"         # web app (Streamlit)
-pip install -e ".[dev]"         # everything, plus pytest and ruff
+pip install -e ".[dev]"         # everything, plus ruff
 ```
 
-Requires Python 3.9+ and NumPy. Matplotlib is optional (only needed for plots).
+Requires Python 3.10+ and NumPy. Matplotlib is optional (only needed for plots).  
 
 ## Command-line usage
 
@@ -108,8 +107,6 @@ src/tltoolkit/
 web/
     app.py         Streamlit app
     ui_helpers.py  pure helper functions used by the app
-tests/             pytest suite (library, CLI and web app)
-examples/demo.py   runnable example
 ```
 
 ## Theory and conventions
@@ -132,6 +129,6 @@ examples/demo.py   runnable example
 
 ```bash
 pip install -e ".[dev]"
-ruff check . && pytest
+ruff check .
 ```
 
