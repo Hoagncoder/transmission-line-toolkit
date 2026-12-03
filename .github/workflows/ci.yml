@@ -1,4 +1,3 @@
-@'
 name: CI
 
 on:
@@ -24,4 +23,3 @@ jobs:
         run: ruff check .
       - name: Smoke test
         run: tlmatch match --zl 100+j50 --freq 1GHz
-'@ | Set-Content -Encoding ascii .github\workflows\ci.yml
