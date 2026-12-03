@@ -235,6 +235,12 @@ with tab_matching:
         else:
             st.info("No matching design is available for this method and these parameters.")
     image_path, image_caption = MATCHING_DIAGRAMS[matching_method]
-    st.image(str(image_path), caption=image_caption, width=700)
+    left_spacer, image_column, right_spacer = st.columns([1, 2, 1], gap="small")
+    with image_column:
+        st.image(
+            str(image_path),
+            caption=image_caption,
+            use_container_width=True,
+        )
 
 # ---------------------------------------------------------------------------
